@@ -106,17 +106,17 @@ const AboutUs = () => {
       bio: "Creative expert with 12+ years in branding and visual design, shaping strategic brand identities.",
       linkedin: "https://www.linkedin.com/in/gannesh-ettam-26307267/",
     },
-    {
-      name: "Sandeep VARA",
-      position: "Digital Marketing Manager",
-      image:
-        "",
-      bio: "AI-driven digital marketer focused on analytics-led campaigns and strategic growth.",
-      linkedin: "",
-    },
+    // {
+    //   name: "Sandeep VARA",
+    //   position: "Digital Marketing Manager",
+    //   image:
+    //     "",
+    //   bio: "AI-driven digital marketer focused on analytics-led campaigns and strategic growth.",
+    //   linkedin: "",
+    // },
     {
       name: "Karthik Chittibomma",
-      position: "Senior Full Stack Developer",
+      position: "Full Stack Developer",
       image: "https://res.cloudinary.com/di1bfo7ma/image/upload/v1759749765/Karthik-Developer_mokpb0.png?f_auto",
       bio: "MERN stack expert building scalable web apps and AI-integrated solutions for business efficiency.",
       linkedin: "https://www.linkedin.com/in/karthikch2630",
